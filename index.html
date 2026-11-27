@@ -224,6 +224,16 @@
         color: var(--ink-soft); display: flex; flex-wrap: wrap; gap: 6px 24px; justify-content: space-between;
       }
 
+
+      /* ---------- Books & more ---------- */
+      .more-grid { display: grid; gap: 22px; grid-template-columns: 1fr; }
+      @media (min-width: 760px) { .more-grid { grid-template-columns: repeat(2, 1fr); } }
+      .more-card { border: 3px solid var(--line); background: var(--surface); padding: 20px 22px; box-shadow: var(--shadow-sm); }
+      .more-card h3 { margin: 0 0 8px; font-size: 21px; }
+      .more-card p { margin: 0 0 10px; color: var(--ink-soft); }
+      .more-card p:last-child { margin-bottom: 0; }
+      .more-card a { font-weight: 700; }
+
       /* ---------- Lightbox ---------- */
       .lightbox {
         position: fixed; inset: 0; z-index: 50; display: none;
@@ -276,7 +286,7 @@
             <p>Born in Arroyo Arenas, Havana, and raised in Hialeah since 1995, he has made some 2,000 works in four years — paintings, portraits, and the geometric print series <strong>RIOT.FEVER.ZAPS.</strong> His next goal is the biggest canvas of all — a city wall. He is preparing work for the public art program on Miami's NW 7th Avenue corridor.</p>
             <div class="cta-row">
               <a class="btn" href="#work">See the work</a>
-              <a class="btn alt" href="https://www.instagram.com/agm1_art" target="_blank" rel="noopener">@agm1_art on Instagram</a>
+              <a class="btn alt" href="https://www.instagram.com/agm1consulting" target="_blank" rel="noopener">@agm1consulting on Instagram</a>
             </div>
           </div>
         </div>
@@ -474,7 +484,7 @@
               </div>
             </div>
             <div class="order-notes">
-              <p><strong>To order:</strong> send a DM on Instagram to <a href="https://www.instagram.com/agm1_art" target="_blank" rel="noopener"><strong>@agm1_art</strong></a> with the design and size. Payment by Cash App or PayPal:</p>
+              <p><strong>To order:</strong> send a DM on Instagram to <a href="https://www.instagram.com/agm1consulting" target="_blank" rel="noopener"><strong>@agm1consulting</strong></a> with the design and size. Payment by Cash App or PayPal:</p>
               <div class="pay-row">
                 <span class="pay-chip">Cash App&nbsp; $abelagm1</span>
                 <span class="pay-chip">PayPal&nbsp; @abelGarcia118</span>
@@ -527,12 +537,49 @@
         </div>
       </section>
 
+            <!-- ============ BOOKS & MORE ============ -->
+      <section id="more">
+        <div class="sec-head">
+          <h2>Books &amp; More</h2>
+          <span class="tag">Novels · The System · Apps · Video</span>
+        </div>
+        <p class="sec-lede">The paintings are one side of the work. The rest — novels, playbooks, apps and channels — lives here.</p>
+        <div class="more-grid">
+          <div class="more-card">
+            <h3>Books by MisterFu — live on Amazon</h3>
+            <p><a href="https://www.amazon.com/dp/B0HQ7BCSDN" target="_blank" rel="noopener">Sunshine in the Machine</a> — Kindle $3.99 · paperback $9.99</p>
+            <p><a href="https://www.amazon.com/dp/B0HNWNKGC1" target="_blank" rel="noopener">Under Hialeah</a> — Kindle $4.99</p>
+            <p><a href="https://www.amazon.com/dp/B0HQDX9B4W" target="_blank" rel="noopener">Still Me</a> — Kindle $4.99</p>
+            <p><a href="https://www.amazon.com/dp/B0HR8NRP76" target="_blank" rel="noopener">The Second Time</a> — Kindle $4.99</p>
+            <p><a href="https://www.amazon.com/dp/B0HS2LLX61" target="_blank" rel="noopener">The Fractal Circuit</a> — Kindle $8.88</p>
+          </div>
+          <div class="more-card">
+            <h3>THE SYSTEM — on Gumroad</h3>
+            <p>THE SYSTEM — $198 · The Course (English &amp; Spanish) — $298 · The Bundle — $398.</p>
+            <p><a href="https://misterfu.gumroad.com" target="_blank" rel="noopener">Get it on Gumroad →</a></p>
+            <p>Playbooks and downloads also on <a href="https://ko-fi.com/misterfu86/shop" target="_blank" rel="noopener">Ko-fi</a> and prints and guides in the <a href="https://www.etsy.com/shop/stateofabelart" target="_blank" rel="noopener">Etsy shop</a>.</p>
+          </div>
+          <div class="more-card">
+            <h3>Apps — live now</h3>
+            <p><a href="https://show-don-t-send-production.up.railway.app" target="_blank" rel="noopener">Glimpse — Show, Don't Send</a> — show a photo without ever sending it. First 5 showings free, then $3.99/mo.</p>
+            <p><a href="https://forge-app-production-37dc.up.railway.app/" target="_blank" rel="noopener">FORGE</a> — a personal workout coach.</p>
+            <p><a href="https://measure-app-production-01fe.up.railway.app/" target="_blank" rel="noopener">GIRTHY</a> — a private, adults-only (18+) measurement app. Nothing is stored.</p>
+          </div>
+          <div class="more-card">
+            <h3>Watch — MisterFu Decoded</h3>
+            <p>Short explainers that decode science, tech, and true stories — what happened, what we know, and what we don't.</p>
+            <p><a href="https://www.youtube.com/@MisterFuDecoded" target="_blank" rel="noopener">Watch on YouTube →</a></p>
+            <p>Everything in one place: <a href="https://agm1consultingllc-sketch.github.io/misterfu-hub/" target="_blank" rel="noopener">the MisterFu Hub →</a></p>
+          </div>
+        </div>
+      </section>
+
       <!-- ============ CONTACT ============ -->
       <div class="contact" id="contact">
         <h2>Own a piece. Book a wall.</h2>
         <p>Originals, RIOT.FEVER.ZAPS. canvas prints, and mural commissions — everything starts with a message.</p>
         <div class="contact-links">
-          <a class="primary" href="https://www.instagram.com/agm1_art" target="_blank" rel="noopener">Instagram — @agm1_art</a>
+          <a class="primary" href="https://www.instagram.com/agm1consulting" target="_blank" rel="noopener">Instagram — @agm1consulting</a>
           <a href="https://ko-fi.com/misterfu86" target="_blank" rel="noopener">Ko-fi Shop</a>
           <a href="mailto:State.of.abel.art@gmail.com">State.of.abel.art@gmail.com</a>
           <a href="tel:+13056767873">305-676-7873</a>
